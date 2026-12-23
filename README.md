@@ -1,9 +1,11 @@
 # Git Découverte
 
-Bonjour, je m'appelle Mohamed Nadi.
+## Présentation
 
-Je suis développeur Full Stack Junior et j'apprends à utiliser Git et GitHub.
+Bonjour, je m'appelle Mohamed Nadi.
+Je suis développeur web Full Stack junior.
+Je maîtrise HTML, CSS, JavaScript, PHP et Laravel.
 
 ## Objectif
 
-Découvrir le versionnement de code et apprendre à collaborer sur des projets.
+Apprendre à utiliser Git et GitHub pour gérer mes projets.
